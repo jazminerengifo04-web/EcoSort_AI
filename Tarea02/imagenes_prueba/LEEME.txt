@@ -1,0 +1,1 @@
+Las 15 imágenes reservadas están en ../fotos_trashnet/prueba/. Sus rutas y resultados se encuentran en ../resultados_prueba.csv.

@@ -1,0 +1,16 @@
+imagen,clase_esperada,prediccion,confianza_porcentaje,acierto,incierto
+fotos_trashnet/prueba/papel/paper565.jpg,papel,papel,99.998,1,0
+fotos_trashnet/prueba/papel/paper123.jpg,papel,papel,100.000,1,0
+fotos_trashnet/prueba/papel/paper81.jpg,papel,papel,99.999,1,0
+fotos_trashnet/prueba/papel/paper282.jpg,papel,carton,99.641,0,0
+fotos_trashnet/prueba/papel/paper486.jpg,papel,papel,100.000,1,0
+fotos_trashnet/prueba/plastico/plastic450.jpg,plastico,plastico,58.026,1,1
+fotos_trashnet/prueba/plastico/plastic254.jpg,plastico,plastico,97.949,1,0
+fotos_trashnet/prueba/plastico/plastic146.jpg,plastico,plastico,93.660,1,0
+fotos_trashnet/prueba/plastico/plastic141.jpg,plastico,papel,55.543,0,1
+fotos_trashnet/prueba/plastico/plastic274.jpg,plastico,plastico,99.997,1,0
+fotos_trashnet/prueba/carton/cardboard384.jpg,carton,papel,99.953,0,0
+fotos_trashnet/prueba/carton/cardboard266.jpg,carton,carton,97.832,1,0
+fotos_trashnet/prueba/carton/cardboard365.jpg,carton,carton,99.998,1,0
+fotos_trashnet/prueba/carton/cardboard188.jpg,carton,carton,100.000,1,0
+fotos_trashnet/prueba/carton/cardboard60.jpg,carton,carton,100.000,1,0

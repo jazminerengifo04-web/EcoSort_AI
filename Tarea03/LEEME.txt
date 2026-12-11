@@ -1,0 +1,19 @@
+TAREA 03 · EJECUCIÓN LOCAL
+
+Desde la carpeta EcoSort_AI, en Fish:
+
+    cd Tarea03
+    source ../.venv/bin/activate.fish
+    python -m pip install -r requirements.txt
+    python tarea03.py --imagen papel_simulado.png --area 500 --modelo ../Tarea01/peso_papel.keras --salida salidas
+
+El área se introduce manualmente en cm². OpenCV guarda la imagen redimensionada,
+la copia en escala de grises y la imagen con el peso estimado. El script también
+crea peso_papel.tflite y compara tres entradas entre Keras y TFLite.
+
+Archivos esperados en salidas/: redimensionada.png, gris.png, resultado.png y
+comparacion.json. Se necesita conexión a PyPI para instalar OpenCV si aún no está
+instalado en el entorno virtual.
+
+El despliegue con Raspberry Pi o Arduino Nano 33 BLE Sense es una propuesta; no
+se declara una ejecución física en esos dispositivos.

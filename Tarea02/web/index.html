@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f3f6f2">
+  <title>EcoSort AI · Clasificador de residuos</title>
+  <link rel="stylesheet" href="styles.css?v=20261208-a2">
+</head>
+<body>
+  <header class="marca">
+    <a class="brand" href="./" aria-label="EcoSort AI, inicio">
+      <img src="ecosort-mark.svg" alt=""><span>EcoSort <i>AI</i></span>
+    </a>
+    <p class="local"><span aria-hidden="true"></span> Clasificación local</p>
+  </header>
+  <main>
+    <div class="page-heading">
+      <h1>Clasificar residuo</h1>
+      <p>Sube una foto de papel, plástico o cartón para identificar el material.</p>
+    </div>
+    <div class="workspace">
+      <aside class="rail" aria-label="Estado del clasificador">
+        <div class="rail-label">HERRAMIENTA</div>
+        <div class="rail-active"><span class="rail-dot"></span>Nueva clasificación</div>
+        <div class="rail-caption">EcoSort analiza cada imagen en este dispositivo.</div>
+        <div class="rail-bottom"><span></span>Modelo local listo</div>
+      </aside>
+      <div class="mesa">
+      <figure class="photo-panel">
+        <div class="photo-head"><span>Imagen seleccionada</span><span class="format">JPG · PNG · WEBP</span></div>
+        <div class="marco">
+          <img id="vista" src="papel.jpg" alt="Vista previa de la fotografía seleccionada" hidden>
+          <canvas id="deteccion" hidden role="img" aria-label="Imagen con residuos segmentados"></canvas>
+        </div>
+        <figcaption id="pie">Vista previa</figcaption>
+      </figure>
+      <section class="tools-panel" aria-label="Clasificar una imagen">
+        <h2>Elige una fotografía</h2>
+        <label class="archivo"><span>Subir una foto</span><input id="imagen" type="file" accept="image/*"></label>
+        <div class="examples-heading"><h3>O prueba con un ejemplo</h3><span>3 materiales</span></div>
+        <div id="ejemplos" aria-label="Fotos de ejemplo"></div>
+        <button id="analizar" class="primary" disabled>Analizar imagen</button>
+        <p id="estado" role="status">Cargando modelo…</p>
+        <div class="result-wrap">
+          <div class="result-title"><span>Resultado</span><span class="result-mark" aria-hidden="true"></span></div>
+          <div id="resultado" aria-live="polite"></div>
+        </div>
+        <div class="segmentacion">
+          <button id="detectar" disabled aria-describedby="estado-detector">Segmentar objetos</button>
+          <p id="estado-detector" role="status">Comprobando el detector local…</p>
+          <button id="revisar-detector" type="button" hidden>Volver a comprobar</button>
+          <ul id="lista-detecciones" aria-label="Objetos detectados"></ul>
+        </div>
+        <button id="separar" disabled>Explorar partes de la foto</button>
+        <div id="recortes"></div>
+      </section>
+      </div>
+    </div>
+    <footer>La confianza es una estimación del modelo. Los resultados por debajo del 70 % se marcan como inciertos.</footer>
+  </main>
+  <script src="vendor/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8.5/dist/teachablemachine-image.min.js"></script>
+  <script src="ejemplos.js"></script>
+  <script src="regiones.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

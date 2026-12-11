@@ -1,0 +1,1 @@
+model.json y pesos.bin contienen el clasificador TensorFlow.js. metadata.json indica el orden de las clases. local.js empaqueta los mismos parámetros para permitir abrir la web con doble clic. El entrenamiento reproducible está en entrenar.cjs.

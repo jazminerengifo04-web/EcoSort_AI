@@ -1,0 +1,20 @@
+# TensorFlow 1.15.5 is supplied by the NVIDIA-enabled base image.
+keras==2.2.4
+h5py==2.10.0
+numpy==1.18.5
+scipy==1.4.1
+Pillow==7.2.0
+matplotlib==3.2.2
+scikit-image==0.16.2
+imageio==2.9.0
+opencv-python==4.2.0.34
+imgaug==0.4.0
+IPython==7.16.1
+pycocotools==2.0.7
+protobuf==3.20.3
+Flask==1.1.4
+Werkzeug==1.0.1
+Jinja2==2.11.3
+itsdangerous==1.1.0
+click==7.1.2
+MarkupSafe==2.0.1

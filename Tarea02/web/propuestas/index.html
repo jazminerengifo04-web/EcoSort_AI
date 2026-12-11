@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Propuestas visuales · EcoSort AI</title>
+<link rel="stylesheet" href="propuestas.css">
+</head>
+<body>
+<header class="barra"><a href="../index.html"><img src="../ecosort-mark.svg" alt="">EcoSort <i>AI</i></a><span>Conceptos de interfaz · vista comparativa</span></header>
+<main>
+<h1>Tres maneras de clasificar residuos</h1>
+<p class="intro">Propuestas visuales para el mismo flujo de EcoSort. Los resultados son ejemplos de diseño, no predicciones del modelo.</p>
+<section class="concepto workbench">
+<div class="titulo"><div><h2>Banco de clasificación</h2><p>La foto es el centro del trabajo. La decisión y sus señales quedan al alcance.</p></div><span>A</span></div>
+<div class="app a-app">
+<aside class="rail"><b class="brand"><img src="../ecosort-mark.svg" alt="">EcoSort <i>AI</i></b><small>CLASIFICADOR</small><div class="active">Nueva clasificación</div><div>Pruebas recientes</div><div class="railbottom">Modelo local · listo</div></aside>
+<div class="a-main"><div class="ap-top"><span>Clasificar residuo</span><button>Elegir otra foto</button></div>
+<div class="a-body"><div class="preview"><img src="../papel.jpg" alt="Foto de ejemplo de papel"></div>
+<div class="result"><small>RESULTADO</small><h3>Plástico</h3><p class="confidence">78,4 <small>%</small></p><div class="meter"><span></span></div><p>Confianza moderada</p><hr><div class="other"><span>Papel</span><b>13,1 %</b></div><div class="other"><span>Cartón</span><b>8,5 %</b></div><button class="primary">Analizar de nuevo</button></div></div>
+<div class="a-note">Ejemplo ilustrativo · las predicciones reales dependen de la foto.</div></div></div>
+</section>
+<section class="concepto gallery">
+<div class="titulo"><div><h2>Galería de ejemplos</h2><p>Empieza explorando materiales y cambia a tu propia foto cuando quieras.</p></div><span>B</span></div>
+<div class="app b-app"><nav><b class="brand"><img src="../ecosort-mark.svg" alt="">EcoSort <i>AI</i></b><span>Clasifica un objeto</span><button>Subir mi foto</button></nav>
+<div class="b-grid"><div class="b-copy"><small>IDENTIFICA EL MATERIAL</small><h3>Un objeto.<br>Una respuesta clara.</h3><p>Prueba con un ejemplo o carga una imagen para empezar.</p><button class="primary">Elegir una foto</button><div class="micro">JPG · PNG · WEBP</div></div>
+<div class="samples"><button><img src="../papel.jpg" alt=""><span>Papel</span></button><button><img src="plastico.jpg" alt=""><span>Plástico</span></button><button><img src="carton.jpg" alt=""><span>Cartón</span></button></div></div>
+<div class="b-foot"><span>La imagen se analiza localmente en este navegador.</span><span>Ejemplos de referencia</span></div></div>
+</section>
+<section class="concepto lab">
+<div class="titulo"><div><h2>Mesa de evaluación</h2><p>Un espacio para revisar lotes, comparar predicciones y detectar confusiones.</p></div><span>C</span></div>
+<div class="app c-app"><nav><b class="brand"><img src="../ecosort-mark.svg" alt="">EcoSort <i>AI</i></b><span>Laboratorio de pruebas</span><button>Importar imágenes</button></nav>
+<div class="c-head"><div><h3>Revisión de imágenes</h3><p>Ejemplo de una sesión de prueba</p></div><button class="primary">Iniciar análisis</button></div>
+<div class="c-summary"><div><small>ARCHIVOS</small><b>12</b></div><div><small>COINCIDEN</small><b>9</b></div><div><small>REVISAR</small><b>3</b></div></div>
+<div class="table"><div class="tr th"><span>Imagen</span><span>Clase esperada</span><span>Predicción</span><span>Confianza</span><span>Estado</span></div>
+<div class="tr"><span><img src="../papel.jpg" alt="">hoja_01.jpg</span><span>Papel</span><b>Papel</b><span>96,2 %</span><em>Coincide</em></div>
+<div class="tr"><span><img src="plastico.jpg" alt="">bolsa_02.jpg</span><span>Plástico</span><b>Plástico</b><span>71,4 %</span><em>Coincide</em></div>
+<div class="tr"><span><img src="carton.jpg" alt="">caja_03.jpg</span><span>Cartón</span><b>Papel</b><span>54,8 %</span><em class="review">Revisar</em></div></div>
+<p class="c-foot">Datos de muestra para mostrar la disposición. No representan una evaluación real del modelo.</p></div>
+</section>
+</main></body></html>

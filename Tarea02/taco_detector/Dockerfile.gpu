@@ -1,0 +1,16 @@
+FROM tensorflow/tensorflow:1.15.5-gpu-py3-jupyter
+
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /opt/ecosort/taco_detector
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential git libglib2.0-0 libsm6 libxext6 libxrender1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements-gpu.txt .
+RUN python -m pip install --no-cache-dir 'pip<22' \
+    && python -m pip install --no-cache-dir -r requirements-gpu.txt
+
+COPY . .
+ENTRYPOINT ["python", "detector.py"]
+EXPOSE 8001

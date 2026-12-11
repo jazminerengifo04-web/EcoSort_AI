@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">Arquitectura local de EcoSort AI</title>
+  <desc id="desc">Una imagen entra a una Raspberry Pi, OpenCV procesa y redimensiona la imagen, el usuario introduce el área manualmente y TensorFlow Lite estima el peso localmente. Un nodo Fog opcional coordina varios dispositivos.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#547564"/></marker>
+    <style>
+      .bg{fill:#f4f6f1}.title{font:700 34px sans-serif;fill:#183d2d}.subtitle{font:17px sans-serif;fill:#526a5b}.label{font:700 18px sans-serif;fill:#183d2d}.body{font:15px sans-serif;fill:#43574a}.small{font:13px sans-serif;fill:#68796d}.box{fill:#fff;stroke:#a7b9a9;stroke-width:2}.edge{fill:#e6efe0;stroke:#6b8e70;stroke-width:2}.optional{fill:#edf1f6;stroke:#8799aa;stroke-width:2;stroke-dasharray:8 6}.line{stroke:#547564;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke:#8495a5;stroke-width:2.5;fill:none;stroke-dasharray:8 6;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="760" rx="24"/>
+  <text class="title" x="64" y="74">EcoSort AI · inferencia local en el borde</text>
+  <text class="subtitle" x="64" y="108">La fotografía se procesa y el peso se estima sin enviar la imagen a la nube.</text>
+
+  <rect class="box" x="64" y="220" width="220" height="190" rx="18"/>
+  <text class="label" x="174" y="264" text-anchor="middle">Entrada</text>
+  <text class="body" x="174" y="300" text-anchor="middle">Foto de papel</text>
+  <text class="body" x="174" y="326" text-anchor="middle">Área ingresada</text>
+  <text class="small" x="174" y="370" text-anchor="middle">cm² · dato manual</text>
+
+  <path class="line" d="M284 315H350"/>
+
+  <rect class="edge" x="360" y="168" width="620" height="300" rx="22"/>
+  <text class="label" x="670" y="207" text-anchor="middle">Raspberry Pi · ejecución Edge propuesta</text>
+  <rect class="box" x="394" y="244" width="250" height="158" rx="14"/>
+  <text class="label" x="519" y="280" text-anchor="middle">OpenCV</text>
+  <text class="body" x="519" y="315" text-anchor="middle">Redimensiona a 640 × 480</text>
+  <text class="body" x="519" y="343" text-anchor="middle">Guarda imagen en gris</text>
+  <text class="small" x="519" y="376" text-anchor="middle">No detecta el área automáticamente</text>
+  <path class="line" d="M644 324H696"/>
+  <rect class="box" x="706" y="244" width="238" height="158" rx="14"/>
+  <text class="label" x="825" y="280" text-anchor="middle">TensorFlow Lite</text>
+  <text class="body" x="825" y="315" text-anchor="middle">Entrada float32 [1, 1]</text>
+  <text class="body" x="825" y="343" text-anchor="middle">Regresión Keras convertida</text>
+  <text class="small" x="825" y="376" text-anchor="middle">Salida: peso estimado en gramos</text>
+
+  <path class="line" d="M980 315H1046"/>
+
+  <rect class="box" x="1056" y="220" width="320" height="190" rx="18"/>
+  <text class="label" x="1216" y="264" text-anchor="middle">Resultado</text>
+  <text class="body" x="1216" y="300" text-anchor="middle">Imagen procesada anotada</text>
+  <text class="body" x="1216" y="326" text-anchor="middle">Peso estimado en gramos</text>
+  <text class="small" x="1216" y="370" text-anchor="middle">Inferencia sin conexión a Internet</text>
+
+  <rect class="optional" x="390" y="548" width="300" height="120" rx="16"/>
+  <text class="label" x="540" y="585" text-anchor="middle">Arduino Nano 33 BLE Sense</text>
+  <text class="small" x="540" y="615" text-anchor="middle">Sensor opcional; no ejecuta esta prueba</text>
+  <path class="dash" d="M540 548V476"/>
+
+  <rect class="optional" x="792" y="548" width="360" height="120" rx="16"/>
+  <text class="label" x="972" y="585" text-anchor="middle">Fog · coordinación cercana opcional</text>
+  <text class="small" x="972" y="615" text-anchor="middle">Agrupa equipos y comparte métricas; no hace falta para inferir</text>
+  <path class="dash" d="M900 468V520H972V548"/>
+
+  <text class="small" x="64" y="715">Estado: flujo propuesto para Raspberry Pi; los artefactos y pruebas se ejecutaron en el entorno local disponible.</text>
+</svg>

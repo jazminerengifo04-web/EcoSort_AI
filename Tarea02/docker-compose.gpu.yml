@@ -1,0 +1,13 @@
+services:
+  detector:
+    image: ecosort-taco-gpu:latest
+    build:
+      context: ./taco_detector
+      dockerfile: Dockerfile.gpu
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

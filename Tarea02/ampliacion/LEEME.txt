@@ -1,0 +1,10 @@
+Ensayo de ampliación · MobileNetV2
+Se añadieron 414 fotografías originales de TrashNet. El manifiesto incluye también las imágenes de la práctica original, que se leen de ../fotos_trashnet. Se conservaron las mismas 15 y 150 imágenes de prueba. Ninguna foto reservada coincide por SHA-256 con una de entrenamiento.
+Datos reales de entrenamiento: 539 papel, 427 plástico y 348 cartón; además se generaron 150 montajes. El modelo candidato obtuvo 139/150 en evaluación, 45/50 en plástico, tres errores con más del 90 % de confianza, 14/15 en la prueba de la guía y 27/30 en escenas sintéticas. El entrenamiento omitió plastico.webp. Al evaluarla por separado, la salida directa del candidato fue papel con 95,94 %; el filtro de cobertura se abstiene. Se conserva el modelo anterior en la página por su mejor desempeño en plástico.
+Para reproducir desde ampliacion:
+  python movil/entrenar.py --pesos RUTA_PESOS_MOBILENET --foto RUTA_PLASTICO_WEBP
+Fuente de las fotos presentes: https://github.com/garythung/trashnet
+Nueva fuente identificada: https://github.com/pedropro/TACO . Seguir la descarga oficial de imágenes, conservar annotations.json y las carpetas batch_* dentro de data. Para recortar bolsas y películas plásticas, papel y cartón según la caja anotada por objeto:
+  python ../movil/importar_taco.py RUTA_A_DATA tacos
+  python movil/entrenar.py --pesos RUTA_PESOS_MOBILENET --taco tacos
+Los recortes de TACO, si se importan, se usan solo para entrenamiento. Las evaluaciones continúan usando TrashNet y la foto externa indicada. El origen y los datos de licencia disponibles por imagen quedan en recortes.csv. Este ensayo se ejecutó sin TACO porque el entorno no pudo descargarlo.

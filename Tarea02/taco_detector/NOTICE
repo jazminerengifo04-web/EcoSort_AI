@@ -1,0 +1,5 @@
+Code adapted from TACO: Trash Annotations in Context Dataset Toolkit.
+Copyright (c) 2019 Pedro F. Proença. Licensed under the MIT License.
+TACO detector includes modifications to Matterport Mask_RCNN.
+Copyright (c) 2017 Matterport, Inc. Licensed under the MIT License.
+See LICENSE.TACO for the TACO repository's license text. Dataset photos may have individual licenses recorded in annotations.json.

@@ -1,0 +1,29 @@
+{
+  "keras_bytes": 18105,
+  "tflite_bytes": 1124,
+  "forma_entrada": [
+    1,
+    1
+  ],
+  "tipo_entrada": "<class 'numpy.float32'>",
+  "comparaciones": [
+    {
+      "area_cm2": 200.0,
+      "keras_g": 1.8784523010253906,
+      "tflite_g": 1.8784523010253906,
+      "diferencia_absoluta_g": 0.0
+    },
+    {
+      "area_cm2": 500.0,
+      "keras_g": 4.064094543457031,
+      "tflite_g": 4.064094543457031,
+      "diferencia_absoluta_g": 0.0
+    },
+    {
+      "area_cm2": 900.0,
+      "keras_g": 6.9782843589782715,
+      "tflite_g": 6.97828483581543,
+      "diferencia_absoluta_g": 4.76837158203125e-07
+    }
+  ]
+}

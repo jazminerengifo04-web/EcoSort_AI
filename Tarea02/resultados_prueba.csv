@@ -1,0 +1,16 @@
+imagen,clase_esperada,prediccion,confianza_porcentaje,acierto,incierto
+prueba/papel/paper565.jpg,papel,papel,99.823,1,0
+prueba/papel/paper123.jpg,papel,papel,99.859,1,0
+prueba/papel/paper81.jpg,papel,papel,55.375,1,1
+prueba/papel/paper282.jpg,papel,papel,89.942,1,0
+prueba/papel/paper486.jpg,papel,papel,96.648,1,0
+prueba/plastico/plastic450.jpg,plastico,papel,61.964,0,1
+prueba/plastico/plastic254.jpg,plastico,plastico,98.089,1,0
+prueba/plastico/plastic146.jpg,plastico,plastico,99.437,1,0
+prueba/plastico/plastic141.jpg,plastico,plastico,99.964,1,0
+prueba/plastico/plastic274.jpg,plastico,plastico,99.999,1,0
+prueba/carton/cardboard384.jpg,carton,papel,59.321,0,1
+prueba/carton/cardboard266.jpg,carton,papel,69.318,0,1
+prueba/carton/cardboard365.jpg,carton,carton,100.0,1,0
+prueba/carton/cardboard188.jpg,carton,carton,99.999,1,0
+prueba/carton/cardboard60.jpg,carton,carton,100.0,1,0

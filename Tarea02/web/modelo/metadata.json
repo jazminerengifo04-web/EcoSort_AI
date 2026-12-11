@@ -1,0 +1,9 @@
+{
+  "labels": [
+    "papel",
+    "plastico",
+    "carton"
+  ],
+  "origen": "TrashNet",
+  "entrenador": "TensorFlow.js"
+}

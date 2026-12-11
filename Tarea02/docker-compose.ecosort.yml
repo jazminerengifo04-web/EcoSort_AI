@@ -1,0 +1,21 @@
+services:
+  web:
+    image: nginx:1.30-alpine
+    ports:
+      - "127.0.0.1:8000:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+
+  detector:
+    image: ecosort-taco:latest
+    build:
+      context: ./taco_detector
+      dockerfile: Dockerfile
+    entrypoint: ["python", "api.py"]
+    ports:
+      - "127.0.0.1:8001:8001"
+    environment:
+      ECOSORT_MODEL_DIR: /opt/ecosort/taco_detector/models/logs
+      ECOSORT_CORS_ORIGINS: http://localhost:8000,http://127.0.0.1:8000
+    volumes:
+      - ./taco_detector/models:/opt/ecosort/taco_detector/models
